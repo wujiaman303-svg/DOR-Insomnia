@@ -1,0 +1,7 @@
+Deposited count columns were verified nonnegative finite integer, with exact12sample suffixes and one-to-one mapping to public GSM records for each cohort.
+No FPKM values were submitted as counts. Inference used only deposited count fields after independent CPM>=1 in>=20% sample filtering, TMM normalization and limma-voom.
+To isolate count-normalization/model choice, the all-sample-mean-FPKM representative row for each duplicated approved symbol was frozen to the existing primary analysis; count expression tests use those same gene/assembled rows. No disease labels influence representative selection.
+Models match the original analysis: age+group forGSE193136 and group forGSE232306. BH uses every tested gene in each complete count comparison.
+The26candidate and11FPKM-supported sets were frozen before this sensitivity analysis and were not reselected or rewritten. Count support requires countFDR<.05, absolute log2FC>=.5 and direction matching both frozenGCdiscovery andinsomnia coefficients.
+These are deposited count estimates. Integer fields do not independently establish the original read-assignment validity; GSE193136 assembledMSTRG annotation and multiple same-symbol rows remain limitations.
+Sensitivity results are exploratory and do not resolve GSE208668 source-study confounding or establish patient-level comorbidity.

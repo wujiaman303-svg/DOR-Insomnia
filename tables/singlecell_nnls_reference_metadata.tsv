@@ -1,0 +1,6 @@
+celltype	n_cells	n_donors	min_cells_in_donor	max_cells_in_donor	clinical_label	included_in_nnls_reference	exclusion_reason
+Stromal	16060	3	3514	7408	Healthy_reference	TRUE	Included
+Unresolved	7693	3	516	4493	Healthy_reference	FALSE	Uncertain cell identity
+Immune	1566	3	224	1078	Healthy_reference	TRUE	Included
+Smooth_muscle	4827	3	328	4056	Healthy_reference	TRUE	Included
+Endothelial	1163	3	297	454	Healthy_reference	TRUE	Included

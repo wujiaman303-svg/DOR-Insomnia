@@ -1,0 +1,16 @@
+donor	celltype	shared_score
+Donor3	Stromal	0.108591249735596
+Donor4	Stromal	0.114512672521641
+Donor5	Stromal	0.14501115247699
+Donor3	Unresolved	0.0881255000319262
+Donor4	Unresolved	0.0940937341356983
+Donor5	Unresolved	0.121041828893351
+Donor3	Smooth_muscle	0.115574611987291
+Donor4	Smooth_muscle	0.136021214865981
+Donor5	Smooth_muscle	0.155459561995203
+Donor3	Immune	0.112938858500718
+Donor4	Immune	0.145347346065363
+Donor5	Immune	0.157684555028075
+Donor3	Endothelial	0.1197491661786
+Donor4	Endothelial	0.108811200518084
+Donor5	Endothelial	0.161117473826089

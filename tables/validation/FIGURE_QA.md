@@ -1,0 +1,15 @@
+# Validation figure QA
+
+Contract: quantitative grids and a cross-disease effect scatter show heterogeneous tissue associations while retaining the negative primary blood result. All quantitative marks use actual deposited observations or fitted full-cohort estimates. R generated every figure and export; Python was used only for non-visual metadata and file-integrity inspection.
+
+Inputs: four deposited granulosa matrices; exact sample matching through public GSM metadata. GSE286918 has116 expression columns mapped one-to-one to116 GSM records, disease labels and two age groups. No samples were silently dropped. Low-expression filters and duplicate-symbol selection do not use disease labels. Full input-to-symbol audits and complete tested-gene tables are provided.
+
+HGNC resolution: raw rows / rows with approved symbol / unique approved symbols before expression filtering are GSE27483258735/42172/42088; GSE193136101323/66356/35727; GSE23230640924/30979/30921; GSE28691858735/42044/42044. Final tested counts are11424,11980,12653,14495. Deposited approved gene_name takes precedence; otherwise use unambiguous Ensembl-HGNC match. Same-symbol duplicates use the largest overall mean row, recorded in the R source.
+
+Statistics: sample-level models use all cohort samples. Volcano ordinates are full-gene BH FDR, with fixed vertical±0.5 model log2FC and horizontalFDR.05. Age-stratum results are sensitivity analyses, not preregistered clinical endpoints. Candidate heatmap uses the fixed upstream first30 ranked blood candidates, explicitly exploratory; black circles mark full-cohort gene-wise BH FDR<.05, not a separate candidate-only correction. Grey tiles mean not tested/detected. The cross-disease scatter plots all11265 shared measured approved genes; strict26 and tissue-replicated11 definitions are in METHODS_GC_cross_disease.txt.
+
+Exports: 183mm width; PDF and SVG preserve text; PNG previews300dpi. R source parse checks passed and full analyses completed. Actual PNGs were inspected, including the null cohorts; an initially clipped volcano caption was wrapped and re-exported. PDF signatures, Helvetica font objects and text-show operators were verified; SVG files contain text nodes. See figure_export_checks.json.
+
+Environment: Cairo reports capability but its shared library cannot load because XQuartz libraries are absent. The export uses base R PDF with Helvetica plus svglite SVG and ragg PNG. This remains the selected R backend and yields editable vector text. The generic nature-figure static checker falsely flags the preferred cairo_pdf device and cannot follow sourced save_reference helpers; these device-preference flags do not describe a missing final export. Actual files and text objects were checked independently. PNGs are previews; PDF/SVG are the vector deliverables. No TIFF was requested.
+
+Scope: no DOR/insomnia phenotype is measured in the same subject across these cohorts. The GSE208668 case/control study-source confounding remains. The26/11 tissue association sets are exploratory additions after primary blood non-significance. They support candidate prioritization only.

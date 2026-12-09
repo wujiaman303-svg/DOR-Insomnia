@@ -1,0 +1,8 @@
+External granulosa analysis uses no insomnia measurements; it is tissue consistency analysis only.
+All primary cohort DE tables apply BH across every independently filtered tested gene, fixedFDR<0.05 and |log2FC|>=0.5.
+GSE274832/GSE193136/GSE232306 use deposited FPKM; log2(FPKM+1), independent FPKM>=1 in>=20% of samples.
+GSE193136 includes age covariate from exact public GSM characteristics; GSE232306 lacks numeric public ages and is an advanced-maternal-age cohort.
+GSE286918 uses integer counts, CPM>=1 in>=20% independent filtering, TMM+voom, age_group adjusted main contrast; young/older contrasts are secondary sensitivity analyses.
+Genes with duplicate symbol retain the highest overall mean row, chosen without group labels. All symbols are restricted to freshly downloaded approved HGNC symbols: use an approved deposited gene_name when available, otherwise an unambiguous HGNC Ensembl match (ensembl_hgnc_verified.tsv); see data/bulk/hgnc_provenance.json.
+GSE193136 includes assembled MSTRG rows; approved deposited gene_name resolves those rows and duplicate symbols retain the highest-mean row. This assembly-based annotation has residual uncertainty. Candidate list is upstream fixed first30 rank candidates. No external tissue significance is used to create a significant primary blood overlap.
+Original193136 and232306 files also include count columns; this reproduction uses FPKM to maintain the prescribed primary analysis and records the count availability for later independently planned sensitivity analysis.

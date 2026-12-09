@@ -1,0 +1,13 @@
+series	gsm	title	source	organism	characteristics	evidence_file	group	age	expression_column	count_column
+GSE193136	GSM5774273	Ovarian granulosa cells-DOR_rep1	Ovarian granulosa cells	Homo sapiens	tissue: Ovarian | age: 38 | treatment: untreated	GSE193136_family.soft	DOR	38	FPKM.DOR_1	count.DOR_1
+GSE193136	GSM5774274	Ovarian granulosa cells-DOR_rep2	Ovarian granulosa cells	Homo sapiens	tissue: Ovarian | age: 28 | treatment: untreated	GSE193136_family.soft	DOR	28	FPKM.DOR_2	count.DOR_2
+GSE193136	GSM5774275	Ovarian granulosa cells-DOR_rep3	Ovarian granulosa cells	Homo sapiens	tissue: Ovarian | age: 37 | treatment: untreated	GSE193136_family.soft	DOR	37	FPKM.DOR_3	count.DOR_3
+GSE193136	GSM5774276	Ovarian granulosa cells-DOR_rep4	Ovarian granulosa cells	Homo sapiens	tissue: Ovarian | age: 30 | treatment: untreated	GSE193136_family.soft	DOR	30	FPKM.DOR_4	count.DOR_4
+GSE193136	GSM5774277	Ovarian granulosa cells-DOR_rep5	Ovarian granulosa cells	Homo sapiens	tissue: Ovarian | age: 39 | treatment: untreated	GSE193136_family.soft	DOR	39	FPKM.DOR_5	count.DOR_5
+GSE193136	GSM5774278	Ovarian granulosa cells-DOR_rep6	Ovarian granulosa cells	Homo sapiens	tissue: Ovarian | age: 36 | treatment: untreated	GSE193136_family.soft	DOR	36	FPKM.DOR_6	count.DOR_6
+GSE193136	GSM5774279	Ovarian granulosa cells-NOR_rep1	Ovarian granulosa cells	Homo sapiens	tissue: Ovarian | age: 30 | treatment: untreated	GSE193136_family.soft	NOR	30	FPKM.NOR_1	count.NOR_1
+GSE193136	GSM5774280	Ovarian granulosa cells-NOR_rep2	Ovarian granulosa cells	Homo sapiens	tissue: Ovarian | age: 30 | treatment: untreated	GSE193136_family.soft	NOR	30	FPKM.NOR_2	count.NOR_2
+GSE193136	GSM5774281	Ovarian granulosa cells-NOR_rep3	Ovarian granulosa cells	Homo sapiens	tissue: Ovarian | age: 33 | treatment: untreated	GSE193136_family.soft	NOR	33	FPKM.NOR_3	count.NOR_3
+GSE193136	GSM5774282	Ovarian granulosa cells-NOR_rep4	Ovarian granulosa cells	Homo sapiens	tissue: Ovarian | age: 29 | treatment: untreated	GSE193136_family.soft	NOR	29	FPKM.NOR_4	count.NOR_4
+GSE193136	GSM5774283	Ovarian granulosa cells-NOR_rep5	Ovarian granulosa cells	Homo sapiens	tissue: Ovarian | age: 32 | treatment: untreated	GSE193136_family.soft	NOR	32	FPKM.NOR_5	count.NOR_5
+GSE193136	GSM5774284	Ovarian granulosa cells-NOR_rep6	Ovarian granulosa cells	Homo sapiens	tissue: Ovarian | age: 28 | treatment: untreated	GSE193136_family.soft	NOR	28	FPKM.NOR_6	count.NOR_6

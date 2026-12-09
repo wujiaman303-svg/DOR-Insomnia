@@ -1,0 +1,3 @@
+cohort	model	method	genes_tested	FDR05	DEG_FDR05_FC05	min_FDR	common_with_FPKM	effect_Pearson	effect_Spearman	candidate26_tested	candidate26_same_direction	candidate26_count_support	frozen11_tested	frozen11_count_support
+GSE193136	~age + group	Deposited integer counts; TMM+voom; fixed primary gene representatives	15266	1	1	0.0348929736319493	11321	0.867660461861496	0.969627247149306	25	22	0	11	0
+GSE232306	~group	Deposited integer counts; TMM+voom; fixed primary gene representatives	15401	8257	7455	5.10958248256309e-06	12313	0.947962364455966	0.980496063496632	26	18	10	11	10

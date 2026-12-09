@@ -1,0 +1,5 @@
+NNLS model quality is poor: median relative residual0.970/0.973.
+This diagnostic prevents interpreting dominant-reference-class maps as validated spatial cell composition.
+All estimates and eligible bins remain available in source tables; none are silently selected to improve the result.
+Zero marker-target vectors are uninformative and are not counted as adequate fits.
+The <=0.5 residual threshold is an explicit post-fit diagnostic, not a selection used for candidate discovery or significance.

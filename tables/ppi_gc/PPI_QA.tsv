@@ -1,0 +1,11 @@
+check	pass	value
+functional: all26inputnodes	True	26
+functional: degree sum=2edges	True	10
+functional: confidence>=0.7	True	0.727
+functional: unique undirected edges	True	5
+functional: correct network type	True	functional
+physical: all26inputnodes	True	26
+physical: degree sum=2edges	True	2
+physical: confidence>=0.7	True	0.999
+physical: unique undirected edges	True	1
+physical: correct network type	True	physical

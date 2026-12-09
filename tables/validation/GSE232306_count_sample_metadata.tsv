@@ -1,0 +1,13 @@
+series	gsm	title	source	organism	characteristics	evidence_file	group	expression_column	count_column
+GSE232306	GSM7325098	DOR_1	ovarian follicle	Homo sapiens	tissue: ovarian follicle | cell type: granulosa cell | phenotype: diminished ovarian reserve	GSE232306_family.soft	DOR	FPKM.DOR_1	count.DOR_1
+GSE232306	GSM7325101	DOR_2	ovarian follicle	Homo sapiens	tissue: ovarian follicle | cell type: granulosa cell | phenotype: diminished ovarian reserve	GSE232306_family.soft	DOR	FPKM.DOR_2	count.DOR_2
+GSE232306	GSM7325103	DOR_3	ovarian follicle	Homo sapiens	tissue: ovarian follicle | cell type: granulosa cell | phenotype: diminished ovarian reserve	GSE232306_family.soft	DOR	FPKM.DOR_3	count.DOR_3
+GSE232306	GSM7325106	DOR_4	ovarian follicle	Homo sapiens	tissue: ovarian follicle | cell type: granulosa cell | phenotype: diminished ovarian reserve	GSE232306_family.soft	DOR	FPKM.DOR_4	count.DOR_4
+GSE232306	GSM7325109	DOR_5	ovarian follicle	Homo sapiens	tissue: ovarian follicle | cell type: granulosa cell | phenotype: diminished ovarian reserve	GSE232306_family.soft	DOR	FPKM.DOR_5	count.DOR_5
+GSE232306	GSM7325110	DOR_6	ovarian follicle	Homo sapiens	tissue: ovarian follicle | cell type: granulosa cell | phenotype: diminished ovarian reserve	GSE232306_family.soft	DOR	FPKM.DOR_6	count.DOR_6
+GSE232306	GSM7325112	NOR_1	ovarian follicle	Homo sapiens	tissue: ovarian follicle | cell type: granulosa cell | phenotype: normal ovarian reserve	GSE232306_family.soft	NOR	FPKM.NOR_1	count.NOR_1
+GSE232306	GSM7325114	NOR_2	ovarian follicle	Homo sapiens	tissue: ovarian follicle | cell type: granulosa cell | phenotype: normal ovarian reserve	GSE232306_family.soft	NOR	FPKM.NOR_2	count.NOR_2
+GSE232306	GSM7325117	NOR_3	ovarian follicle	Homo sapiens	tissue: ovarian follicle | cell type: granulosa cell | phenotype: normal ovarian reserve	GSE232306_family.soft	NOR	FPKM.NOR_3	count.NOR_3
+GSE232306	GSM7325120	NOR_4	ovarian follicle	Homo sapiens	tissue: ovarian follicle | cell type: granulosa cell | phenotype: normal ovarian reserve	GSE232306_family.soft	NOR	FPKM.NOR_4	count.NOR_4
+GSE232306	GSM7325123	NOR_5	ovarian follicle	Homo sapiens	tissue: ovarian follicle | cell type: granulosa cell | phenotype: normal ovarian reserve	GSE232306_family.soft	NOR	FPKM.NOR_5	count.NOR_5
+GSE232306	GSM7325124	NOR_6	ovarian follicle	Homo sapiens	tissue: ovarian follicle | cell type: granulosa cell | phenotype: normal ovarian reserve	GSE232306_family.soft	NOR	FPKM.NOR_6	count.NOR_6

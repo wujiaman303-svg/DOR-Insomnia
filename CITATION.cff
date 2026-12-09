@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Analysis code for: Tissue-stratified transcriptomic exploration of diminished ovarian reserve and sleep disturbance"
+abstract: "R and Python analysis code, result tables and figures for a multi-cohort transcriptomic study of diminished ovarian reserve and sleep disturbance. The repository contains analysis code and derived results; raw expression data are retrieved from GEO using the supplied manifests."
+type: software
+authors:
+  - family-names: Wu
+    given-names: Jiaman
+    affiliation: "Department of Chinese Medicine, Shenzhen Maternity and Child Healthcare Hospital, Southern Medical University"
+  - family-names: Lin
+    given-names: Yanting
+  - family-names: Luo
+    given-names: Yu
+  - family-names: Ning
+    given-names: Yan
+  - family-names: Zhuo
+    given-names: Yuanyuan
+license: MIT
+version: 1.0.0
+date-released: "2026-12-09"
+repository-code: "https://github.com/wujiaman303-svg/DOR-Insomnia"
+doi: "10.5281/zenodo.REPLACE_WITH_DOI_NUMBER"
+keywords:
+  - diminished ovarian reserve
+  - sleep disturbance
+  - transcriptomics
+  - granulosa cells
+  - single-nucleus RNA sequencing
+  - spatial transcriptomics

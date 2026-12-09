@@ -1,0 +1,3 @@
+sample	reference_genes	reference_celltypes	bins	mean_relative_immune_weight	median_relative_residual
+GSM8263824_scStereo_age32.tissue	120	4	59762	0.0300543598357834	0.970295065268921
+GSM8263825_scStereo_age34.tissue	120	4	39717	0.025881445525462	0.973022907887952

@@ -1,0 +1,8 @@
+ROOT: /Users/mac/Documents/Codex/2026-12-07/ni-a-h/outputs/DOR_Insomnia
+Minimum STRING confidence: 0.7
+Granulosa DOR-insomnia cross-cohort association: Input: /Users/mac/Documents/Codex/2026-12-07/ni-a-h/outputs/DOR_Insomnia/tables/shared_GC_insomnia.tsv
+Granulosa DOR-insomnia cross-cohort association: Exploratory tissue comparison, added after the blood null result. Granulosa DOR and PBMC insomnia derive from independent cohorts and different tissues. This cross-cohort association does not establish an observed dual-diagnosis patient phenotype or disease causality; insomnia/source-study confounding persists.
+Granulosa DOR-insomnia cross-cohort association: Unique input genes: 26 ; canonical protein nodes: 26 . All canonical input nodes are retained, including isolates.
+Granulosa DOR-insomnia cross-cohort association: Completed functional network: 26 nodes, 5 edges, 20 isolates. Confidence measures association evidence; it is not a disease-effect estimate.
+Granulosa DOR-insomnia cross-cohort association: Completed physical network: 26 nodes, 1 edges, 24 isolates. Confidence measures association evidence; it is not a disease-effect estimate.
+Granulosa DOR-insomnia cross-cohort association: Interpretation: functional associations are not direct binding. Physical-network support may reflect complex co-membership. Experimental/text/database channels do not independently establish direct binding or disease causality.

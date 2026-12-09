@@ -1,0 +1,12 @@
+Official HGNC mapping: 45601 approved symbols; 4 ambiguous Ensembl IDs excluded without guessing.
+DOR expression: log2(FPKM+1), filter FPKM>=1 in >=20% of all samples; duplicate symbol chooses highest overall mean; no count-based DESeq2 is applied to FPKM.
+DOR annotation provenance: official HGNC complete set, downloaded with checksum/source provenance in data/bulk/hgnc_provenance.json. Exact current approved symbols only; the unversioned legacy map is not used in the primary analysis.
+DOR: 10686 genes tested; 0 DEGs (BH FDR<0.05 and |log2FC|>=0.5); design ~group.
+Insomnia disease and source study are perfectly confounded: rank(group+study)=2 < 3 columns. The adjusted group effect still combines disease and source-study effects; it is not an identifiable pure insomnia effect.
+Insomnia annotation: 17185 platform features retain exact current HGNC approved symbols; 16025 legacy/internal/unmatched features excluded, with no alias guessing.
+Insomnia values are already on a log2-compatible scale; GEO processing explicitly states quantile normalization and log2 transformation. No second log or quantile normalization was applied.
+insomnia: 17184 genes tested; 5209 DEGs (BH FDR<0.05 and |log2FC|>=0.5); design ~age + sex + BMI + group.
+insomnia_female_sensitivity: 17184 genes tested; 4997 DEGs (BH FDR<0.05 and |log2FC|>=0.5); design ~age + BMI + group.
+Common measured background: 8449 genes; strict shared DEGs: 0; concordant shared: 0. Thresholds were not relaxed.
+No strict shared DEGs: no shared-expression heatmap or shared-gene network should be claimed.
+No CV or ROC claims are made from these discovery cohorts. All findings are exploratory with respect to actual DOR-insomnia comorbidity.

@@ -1,0 +1,2 @@
+source	target	score	nscore	fscore	pscore	ascore	escore	dscore	tscore	network_type
+HMGCR	INSIG1	0.999	0	0	0	0	0.999	0	0.383	physical

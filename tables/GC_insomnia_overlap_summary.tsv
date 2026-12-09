@@ -1,0 +1,11 @@
+metric	count
+common_approved_gene_background	11265
+GC_DOR_DEG_in_background	703
+insomnia_DEG_in_background	4226
+joint_DEG_either_direction	244
+joint_DEG_concordant	90
+joint_DEG_discordant	154
+conjunction_FDR05_in_background	536
+strict_shared_concordant_and_conjunction	26
+strict_shared_AMA_replicated	11
+primary_blood_shared_DEG	0

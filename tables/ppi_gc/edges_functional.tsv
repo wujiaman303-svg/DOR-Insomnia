@@ -1,0 +1,6 @@
+source	target	score	nscore	fscore	pscore	ascore	escore	dscore	tscore	network_type
+HMGCR	INSIG1	0.999	0	0	0	0.289	0.999	0	0.895	functional
+FDPS	FDFT1	0.996	0.061	0	0	0.581	0.066	0.915	0.905	functional
+HMGCR	FDPS	0.966	0.068	0	0	0.329	0.178	0	0.942	functional
+HMGCR	FDFT1	0.955	0.057	0	0	0.437	0.077	0	0.92	functional
+THY1	SNCG	0.727	0	0	0	0.094	0	0	0.712	functional

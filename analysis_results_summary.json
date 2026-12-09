@@ -1,0 +1,65 @@
+{
+  "DOR_blood": {
+    "tested_genes": 10686,
+    "significant_DEGs": 0,
+    "cases": 10,
+    "controls": 10
+  },
+  "insomnia_PBMC": {
+    "tested_genes": 17184,
+    "significant_DEGs": 5209,
+    "cases": 17,
+    "controls": 25,
+    "age": "60-80",
+    "study_source_fully_confounded": true
+  },
+  "granulosa_cross_cohort": {
+    "background": 11265,
+    "strict_concordant_candidates": 26,
+    "AMA_FPKM_supported": 11,
+    "count_model_retained": 10
+  },
+  "single_cell_reference": {
+    "deposited_cells": 37407,
+    "post_QC_cells": 31309,
+    "clusters": 21,
+    "donors": 3,
+    "Stromal": 16060,
+    "Smooth_muscle": 4827,
+    "Immune": 1566,
+    "Endothelial": 1163,
+    "Unresolved": 7693
+  },
+  "spatial_reference": {
+    "adult_donors": 2,
+    "ages": [
+      32,
+      34
+    ],
+    "nonzero_bins": [
+      61577,
+      50340
+    ],
+    "bin_um": 25,
+    "all_UMIs": 193418645,
+    "nnls_median_relative_residual": [
+      0.970295065268921,
+      0.973022907887952
+    ],
+    "reliable_composition": false
+  },
+  "PPI": {
+    "nodes": 26,
+    "functional_edges": 5,
+    "physical_edges": 1,
+    "physical_association": "HMGCR-INSIG1",
+    "common_background_STRING_proteins": 11170
+  },
+  "regulatory_reference": {
+    "TF_target_pairs": 312,
+    "detection_eligible_pairs": 63,
+    "retained_edges": 0,
+    "modules": 0
+  },
+  "overall_interpretation": "Exploratory sterol-associated candidates; no established within-person DOR-insomnia comorbidity or causality."
+}

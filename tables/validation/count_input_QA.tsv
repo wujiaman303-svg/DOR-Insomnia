@@ -1,0 +1,3 @@
+cohort	input_rows	count_columns	matched_GSM_records	unique_GSM_records	nonnegative_finite_integer	max_fractional_count	n_DOR	n_NOR	approved_representatives_before_filter	genes_tested	min_raw_library_size	max_raw_library_size
+GSE193136	101323	12	12	12	TRUE	0	6	6	35727	15266	48675003	70478661
+GSE232306	40924	12	12	12	TRUE	0	6	6	30921	15401	76189776	91634112

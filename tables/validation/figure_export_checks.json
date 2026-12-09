@@ -1,0 +1,48 @@
+[
+  {
+    "file": "exploratory_candidate_tissue_consistency.pdf",
+    "bytes": 9296,
+    "pdf_header": true,
+    "text_operators_present": true,
+    "font_names": [
+      "Helvetica",
+      "Helvetica-Bold"
+    ]
+  },
+  {
+    "file": "GC_insomnia_cross_disease.pdf",
+    "bytes": 623497,
+    "pdf_header": true,
+    "text_operators_present": true,
+    "font_names": [
+      "Helvetica",
+      "Helvetica-Bold"
+    ]
+  },
+  {
+    "file": "external_DOR_volcanoes.pdf",
+    "bytes": 2261191,
+    "pdf_header": true,
+    "text_operators_present": true,
+    "font_names": [
+      "Helvetica",
+      "Helvetica-Bold",
+      "Symbol"
+    ]
+  },
+  {
+    "file": "exploratory_candidate_tissue_consistency.svg",
+    "svg_text_nodes": 41,
+    "bytes": 35282
+  },
+  {
+    "file": "external_DOR_volcanoes.svg",
+    "svg_text_nodes": 80,
+    "bytes": 7404090
+  },
+  {
+    "file": "GC_insomnia_cross_disease.svg",
+    "svg_text_nodes": 16,
+    "bytes": 1651213
+  }
+]

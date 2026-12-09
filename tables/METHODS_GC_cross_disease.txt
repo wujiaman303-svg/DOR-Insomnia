@@ -1,0 +1,6 @@
+This tissue comparison was added after the primary DOR blood analysis yielded no significant genes and is therefore exploratory, not a preregistered primary endpoint.
+Strict set requires both complete-cohort BH FDR<0.05 and absolute model log2FC>=0.5, same sign, and partial-conjunction BH FDR<0.05.
+Partial-conjunction p=max(two two-sided model p-values), BH over every common approved measured gene before selecting significant overlaps.
+GSE286918 models age_group + DOR group using TMM+voom; GSE208668 uses the source insomnia model and remains affected by study-group confounding.
+GSE232306 replicates DOR tissue direction with FDR<0.05 and |log2FC|>=0.5 in AMA granulosa samples; it does not replicate the insomnia phenotype.
+No patient-level DOR+insomnia specificity, causality, diagnosis or prospective performance follows from these separate cohorts.

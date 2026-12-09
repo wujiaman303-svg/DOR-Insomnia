@@ -1,0 +1,4 @@
+cohort	tested_genes	DEGs	n_case	n_control
+DOR	10661	0	10	10
+Insomnia	33209	7686	17	25
+Female_insomnia_sensitivity	33209	7175	11	13

@@ -1,0 +1,7 @@
+cohort	analysis	n_DOR	n_NOR	genes_tested	DEG_FDR05_FC05	FDR05	min_FDR	model	method
+GSE274832	main	3	3	11424	0	0	0.258380886014292	~group	log2(FPKM+1) + limma trend
+GSE193136	main	6	6	11980	0	0	0.0508803921344808	~age + group	log2(FPKM+1) + limma trend
+GSE232306	main	6	6	12653	6246	7825	1.33075002864896e-06	~group	log2(FPKM+1) + limma trend
+GSE286918	main	62	54	14495	863	2495	9.73704396278808e-07	~age_group + group	TMM + limma voom
+GSE286918_young	age_stratum_sensitivity	26	34	14440	212	296	0.00336171086873066	~group	TMM + limma voom
+GSE286918_older	age_stratum_sensitivity	36	20	14362	272	665	0.00348983226565157	~group	TMM + limma voom

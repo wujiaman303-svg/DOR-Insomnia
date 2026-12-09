@@ -1,0 +1,17 @@
+ligand	receptor	mapping_available	interpretation
+IGF1	IGF1R	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+KITLG	KIT	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+VEGFA	KDR	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+CXCL12	CXCR4	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+TGFB1	TGFBR1	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+CSF1	CSF1R	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+SPP1	CD44	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+JAG1	NOTCH1	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+BMP4	BMPR1A	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+TGFA	EGFR	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+EGF	EGFR	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+PDGFB	PDGFRB	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+FGF2	FGFR1	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+GAS6	AXL	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+CCL2	CCR2	TRUE	Exploratory canonical expression products; complexes and cofactors omitted
+HGF	MET	TRUE	Exploratory canonical expression products; complexes and cofactors omitted

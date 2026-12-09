@@ -1,0 +1,3 @@
+network_type	input_genes	canonical_nodes	edges	isolates	confidence_min	centrality
+functional	26	26	5	20	0.7	degree and unweighted betweenness
+physical	26	26	1	24	0.7	degree and unweighted betweenness

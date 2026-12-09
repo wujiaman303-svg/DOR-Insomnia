@@ -1,0 +1,18 @@
+check	pass	value
+DOR sample-metadata alignment	TRUE	20
+Insomnia sample-metadata alignment	TRUE	42
+DOR limma coefficient equals observed log-expression mean difference	TRUE	5.10702591327572e-15
+DOR BH independently recalculated	TRUE	2.22044604925031e-16
+DOR fixed primary thresholds	TRUE	0
+DOR unique gene names	TRUE	10686
+insomnia BH independently recalculated	TRUE	1.19348975147204e-15
+insomnia fixed primary thresholds	TRUE	5209
+insomnia unique gene names	TRUE	17184
+insomnia_female_sensitivity BH independently recalculated	TRUE	1.22124532708767e-15
+insomnia_female_sensitivity fixed primary thresholds	TRUE	4997
+insomnia_female_sensitivity unique gene names	TRUE	17184
+Independent covariate-adjusted lm coefficient PROK2	TRUE	3.77475828372553e-15
+Independent female-only lm coefficient	TRUE	0
+Strict shared genes match exact intersection	TRUE	0
+Common background equals tested-gene intersection	TRUE	8449
+Disease/source-study nonidentifiability explicitly verified	TRUE	2 / 3

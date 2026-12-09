@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='504.00pt' height='288.00pt' viewBox='0 0 504.00 288.00'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw1MDQuMDB8MC4wMHwyODguMDA='>
+    <rect x='0.00' y='0.00' width='504.00' height='288.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw1MDQuMDB8MC4wMHwyODguMDA=)'>
+<rect x='115.20' y='178.44' width='111.43' height='18.10' style='stroke-width: 0.75; stroke: none; fill: #4DBBD5;' />
+<rect x='115.20' y='156.72' width='111.43' height='18.10' style='stroke-width: 0.75; stroke: none; fill: #4DBBD5;' />
+<rect x='115.20' y='135.01' width='111.43' height='18.10' style='stroke-width: 0.75; stroke: none; fill: #E64B35;' />
+<rect x='115.20' y='113.30' width='222.86' height='18.10' style='stroke-width: 0.75; stroke: none; fill: #E64B35;' />
+<rect x='115.20' y='91.58' width='222.86' height='18.10' style='stroke-width: 0.75; stroke: none; fill: #E64B35;' />
+<rect x='115.20' y='69.87' width='334.29' height='18.10' style='stroke-width: 0.75; stroke: none; fill: #E64B35;' />
+<text x='100.80' y='190.50' text-anchor='end' style='font-size: 8.40px; font-family: "Helvetica";' textLength='21.45px' lengthAdjust='spacingAndGlyphs'>THY1</text>
+<text x='100.80' y='168.78' text-anchor='end' style='font-size: 8.40px; font-family: "Helvetica";' textLength='24.25px' lengthAdjust='spacingAndGlyphs'>SNCG</text>
+<text x='100.80' y='147.07' text-anchor='end' style='font-size: 8.40px; font-family: "Helvetica";' textLength='27.52px' lengthAdjust='spacingAndGlyphs'>INSIG1</text>
+<text x='100.80' y='125.35' text-anchor='end' style='font-size: 8.40px; font-family: "Helvetica";' textLength='22.38px' lengthAdjust='spacingAndGlyphs'>FDPS</text>
+<text x='100.80' y='103.64' text-anchor='end' style='font-size: 8.40px; font-family: "Helvetica";' textLength='26.11px' lengthAdjust='spacingAndGlyphs'>FDFT1</text>
+<text x='100.80' y='81.92' text-anchor='end' style='font-size: 8.40px; font-family: "Helvetica";' textLength='31.70px' lengthAdjust='spacingAndGlyphs'>HMGCR</text>
+<text x='302.40' y='20.30' text-anchor='middle' style='font-size: 14.40px; font-weight: bold; font-family: "Helvetica";' textLength='350.28px' lengthAdjust='spacingAndGlyphs'>Granulosa DOR-insomnia cross-cohort association</text>
+<text x='302.40' y='37.58' text-anchor='middle' style='font-size: 14.40px; font-weight: bold; font-family: "Helvetica";' textLength='218.33px' lengthAdjust='spacingAndGlyphs'>STRING functional associations</text>
+<text x='302.40' y='54.86' text-anchor='middle' style='font-size: 14.40px; font-weight: bold; font-family: "Helvetica";' textLength='174.34px' lengthAdjust='spacingAndGlyphs'>Connected input proteins</text>
+<text x='302.40' y='256.32' text-anchor='middle' style='font-size: 12.00px; font-family: "Helvetica";' textLength='177.41px' lengthAdjust='spacingAndGlyphs'>Degree in the input-gene network</text>
+<line x1='115.20' y1='201.60' x2='449.49' y2='201.60' style='stroke-width: 0.75;' />
+<line x1='115.20' y1='201.60' x2='115.20' y2='208.80' style='stroke-width: 0.75;' />
+<line x1='170.91' y1='201.60' x2='170.91' y2='208.80' style='stroke-width: 0.75;' />
+<line x1='226.63' y1='201.60' x2='226.63' y2='208.80' style='stroke-width: 0.75;' />
+<line x1='282.34' y1='201.60' x2='282.34' y2='208.80' style='stroke-width: 0.75;' />
+<line x1='338.06' y1='201.60' x2='338.06' y2='208.80' style='stroke-width: 0.75;' />
+<line x1='393.77' y1='201.60' x2='393.77' y2='208.80' style='stroke-width: 0.75;' />
+<line x1='449.49' y1='201.60' x2='449.49' y2='208.80' style='stroke-width: 0.75;' />
+<text x='115.20' y='227.52' text-anchor='middle' style='font-size: 12.00px; font-family: "Helvetica";' textLength='16.67px' lengthAdjust='spacingAndGlyphs'>0.0</text>
+<text x='170.91' y='227.52' text-anchor='middle' style='font-size: 12.00px; font-family: "Helvetica";' textLength='16.67px' lengthAdjust='spacingAndGlyphs'>0.5</text>
+<text x='226.63' y='227.52' text-anchor='middle' style='font-size: 12.00px; font-family: "Helvetica";' textLength='16.67px' lengthAdjust='spacingAndGlyphs'>1.0</text>
+<text x='282.34' y='227.52' text-anchor='middle' style='font-size: 12.00px; font-family: "Helvetica";' textLength='16.67px' lengthAdjust='spacingAndGlyphs'>1.5</text>
+<text x='338.06' y='227.52' text-anchor='middle' style='font-size: 12.00px; font-family: "Helvetica";' textLength='16.67px' lengthAdjust='spacingAndGlyphs'>2.0</text>
+<text x='393.77' y='227.52' text-anchor='middle' style='font-size: 12.00px; font-family: "Helvetica";' textLength='16.67px' lengthAdjust='spacingAndGlyphs'>2.5</text>
+<text x='449.49' y='227.52' text-anchor='middle' style='font-size: 12.00px; font-family: "Helvetica";' textLength='16.67px' lengthAdjust='spacingAndGlyphs'>3.0</text>
+<polyline points='115.20,64.80 115.20,201.60 489.60,201.60 ' style='stroke-width: 0.75;' />
+<text x='302.40' y='279.36' text-anchor='middle' style='font-size: 7.20px; font-family: "Helvetica";' textLength='203.06px' lengthAdjust='spacingAndGlyphs'>20 zero-degree input proteins retained in full network and tables</text>
+</g>
+</g>
+</svg>

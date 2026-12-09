@@ -1,0 +1,4 @@
+sample_id	donor	cells_before	cells_after	excluded	rule
+GSM8122365	Donor3	14333	11056	3277	nFeature>=200; nFeature<8000; mitochondrial percentage<20 when available
+GSM8122366	Donor4	13902	12781	1121	nFeature>=200; nFeature<8000; mitochondrial percentage<20 when available
+GSM8122367	Donor5	9172	7472	1700	nFeature>=200; nFeature<8000; mitochondrial percentage<20 when available

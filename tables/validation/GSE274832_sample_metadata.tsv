@@ -1,0 +1,7 @@
+series	gsm	title	source	organism	characteristics	evidence_file	group	expression_column
+GSE274832	GSM8458766	DOR1	ovary	Homo sapiens	tissue: ovary | cell type: granulosa cell | condition: diminished ovarian reserve (DOR)	GSE274832_family.soft	DOR	DOR1
+GSE274832	GSM8458767	DOR2	ovary	Homo sapiens	tissue: ovary | cell type: granulosa cell | condition: diminished ovarian reserve (DOR)	GSE274832_family.soft	DOR	DOR2
+GSE274832	GSM8458768	DOR3	ovary	Homo sapiens	tissue: ovary | cell type: granulosa cell | condition: diminished ovarian reserve (DOR)	GSE274832_family.soft	DOR	DOR3
+GSE274832	GSM8458763	NOR1	ovary	Homo sapiens	tissue: ovary | cell type: granulosa cell | condition: normal ovarian reserve (NOR)	GSE274832_family.soft	NOR	NOR1
+GSE274832	GSM8458764	NOR2	ovary	Homo sapiens	tissue: ovary | cell type: granulosa cell | condition: normal ovarian reserve (NOR)	GSE274832_family.soft	NOR	NOR2
+GSE274832	GSM8458765	NOR3	ovary	Homo sapiens	tissue: ovary | cell type: granulosa cell | condition: normal ovarian reserve (NOR)	GSE274832_family.soft	NOR	NOR3

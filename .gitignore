@@ -1,0 +1,17 @@
+.DS_Store
+__MACOSX/
+*.Rproj.user/
+.Rhistory
+.RData
+*.rds
+*.RData
+
+# Raw downloaded data and bulky retrieval evidence are intentionally excluded.
+# They are restored from GEO with scripts/download_core_data.py using
+# data_download_manifest.tsv (SHA256-verified).
+data/
+evidence/
+
+# Local dependency libraries must not be committed.
+.Rlib/
+work/

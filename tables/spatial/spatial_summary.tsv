@@ -1,0 +1,3 @@
+sample	age	all_nonzero_tissue_bins	genes	total_UMI	deconvolution_QC_bins	median_UMI	median_features	mean_score	median_score	score_depth_spearman
+GSM8263824_scStereo_age32.tissue	32	61577	31922	103790297	59762	1714	753	0.0876193235725078	0.0759036806577731	0.175163768278877
+GSM8263825_scStereo_age34.tissue	34	50340	31016	89628348	39717	1967	743	0.0699232596647736	0.0607229289596665	0.289366469494043

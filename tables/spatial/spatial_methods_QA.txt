@@ -1,0 +1,7 @@
+Adult reference spatial analysis; two donors, ages32 and34.
+All nonzero bins enter expression maps. NNLS uses >=200 genes and >=500 UMIs; all exclusions are enumerated in spatial_summary.tsv.
+The gene list derives from independent granulosa DOR and PBMC insomnia associations; it does not establish a disease-associated tissue increase.
+Coordinates: native chip coordinates; resolution500nm; non-overlapping50x50 bins=25um.
+No H&E images were available in these GEO GEF files. No H&E overlay was fabricated.
+One global colour scale is used across the two sections. No per-bin p values or disease comparisons are calculated.
+NNLS uses linear expression, nonnegative constraints and per-gene reference scaling. Relative weights are descriptive and sensitive to platform/reference completeness.

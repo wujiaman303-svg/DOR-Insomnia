@@ -1,0 +1,33 @@
+Reading GSE274832
+GSE274832: 11424 genes with independent expression filter; 3 DOR / 3 NOR; format FPKM
+    cohort analysis n_DOR n_NOR genes_tested DEG_FDR05_FC05 FDR05   min_FDR
+ GSE274832     main     3     3        11424              0     0 0.2583809
+  model                     method
+ ~group log2(FPKM+1) + limma trend
+Reading GSE193136
+GSE193136: 11980 genes with independent expression filter; 6 DOR / 6 NOR; format FPKM
+    cohort analysis n_DOR n_NOR genes_tested DEG_FDR05_FC05 FDR05    min_FDR
+ GSE193136     main     6     6        11980              0     0 0.05088039
+        model                     method
+ ~age + group log2(FPKM+1) + limma trend
+Reading GSE232306
+GSE232306: 12653 genes with independent expression filter; 6 DOR / 6 NOR; format FPKM
+    cohort analysis n_DOR n_NOR genes_tested DEG_FDR05_FC05 FDR05     min_FDR
+ GSE232306     main     6     6        12653           6246  7825 1.33075e-06
+  model                     method
+ ~group log2(FPKM+1) + limma trend
+Reading GSE286918
+GSE286918: 14495 genes with independent expression filter; 62 DOR / 54 NOR; format integer count
+    cohort analysis n_DOR n_NOR genes_tested DEG_FDR05_FC05 FDR05      min_FDR
+ GSE286918     main    62    54        14495            863  2495 9.737044e-07
+              model           method
+ ~age_group + group TMM + limma voom
+          cohort                             analysis n_DOR n_NOR genes_tested
+ GSE286918_young prespecified_age_stratum_sensitivity    26    34        14440
+ DEG_FDR05_FC05 FDR05     min_FDR  model           method
+            212   296 0.003361711 ~group TMM + limma voom
+          cohort                             analysis n_DOR n_NOR genes_tested
+ GSE286918_older prespecified_age_stratum_sensitivity    36    20        14362
+ DEG_FDR05_FC05 FDR05     min_FDR  model           method
+            272   665 0.003489832 ~group TMM + limma voom
+Candidate analysis uses the first30 previously ranked blood candidates, without external tissue-driven reselection. All labels remain exploratory.

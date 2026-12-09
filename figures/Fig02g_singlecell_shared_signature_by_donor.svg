@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='518.74pt' height='297.64pt' viewBox='0 0 518.74 297.64'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw1MTguNzR8MC4wMHwyOTcuNjQ='>
+    <rect x='0.00' y='0.00' width='518.74' height='297.64' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw1MTguNzR8MC4wMHwyOTcuNjQ=)'>
+<rect x='-0.000000000000064' y='0.00' width='518.74' height='297.64' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpMjUuODJ8NDY5LjYxfDI0LjA5fDI2MS4yMQ=='>
+    <rect x='25.82' y='24.09' width='443.79' height='237.12' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMjUuODJ8NDY5LjYxfDI0LjA5fDI2MS4yMQ==)'>
+<rect x='25.82' y='24.09' width='443.79' height='237.12' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<circle cx='65.64' cy='189.99' r='2.15' style='stroke-width: 0.45; stroke: none; fill: #4DBBD5;' />
+<polygon points='77.02,169.17 79.91,174.18 74.13,174.18 ' style='stroke-width: 0.45; stroke: none; fill: #E64B35;' />
+<polygon points='86.26,84.58 90.55,84.58 90.55,80.29 86.26,80.29 ' style='stroke-width: 0.45; stroke: none; fill: #00A087;' />
+<circle cx='150.99' cy='250.44' r='2.15' style='stroke-width: 0.45; stroke: none; fill: #4DBBD5;' />
+<polygon points='162.37,229.47 165.26,234.48 159.48,234.48 ' style='stroke-width: 0.45; stroke: none; fill: #E64B35;' />
+<polygon points='171.60,155.37 175.89,155.37 175.89,151.08 171.60,151.08 ' style='stroke-width: 0.45; stroke: none; fill: #00A087;' />
+<circle cx='236.34' cy='169.37' r='2.15' style='stroke-width: 0.45; stroke: none; fill: #4DBBD5;' />
+<polygon points='247.71,105.65 250.60,110.65 244.82,110.65 ' style='stroke-width: 0.45; stroke: none; fill: #E64B35;' />
+<polygon points='256.95,53.72 261.24,53.72 261.24,49.43 256.95,49.43 ' style='stroke-width: 0.45; stroke: none; fill: #00A087;' />
+<circle cx='321.68' cy='177.15' r='2.15' style='stroke-width: 0.45; stroke: none; fill: #4DBBD5;' />
+<polygon points='333.06,78.11 335.95,83.11 330.17,83.11 ' style='stroke-width: 0.45; stroke: none; fill: #E64B35;' />
+<polygon points='342.29,47.15 346.58,47.15 346.58,42.86 342.29,42.86 ' style='stroke-width: 0.45; stroke: none; fill: #00A087;' />
+<circle cx='407.03' cy='157.04' r='2.15' style='stroke-width: 0.45; stroke: none; fill: #4DBBD5;' />
+<polygon points='418.40,186.01 421.29,191.01 415.51,191.01 ' style='stroke-width: 0.45; stroke: none; fill: #E64B35;' />
+<polygon points='427.64,37.01 431.93,37.01 431.93,32.72 427.64,32.72 ' style='stroke-width: 0.45; stroke: none; fill: #00A087;' />
+</g>
+<g clip-path='url(#cpMC4wMHw1MTguNzR8MC4wMHwyOTcuNjQ=)'>
+<polyline points='25.82,261.21 25.82,24.09 ' style='stroke-width: 0.64; stroke-linecap: square;' />
+<text x='22.68' y='217.38' text-anchor='end' style='font-size: 5.60px; font-family: "Helvetica";' textLength='10.88px' lengthAdjust='spacingAndGlyphs'>0.10</text>
+<text x='22.68' y='158.31' text-anchor='end' style='font-size: 5.60px; font-family: "Helvetica";' textLength='10.88px' lengthAdjust='spacingAndGlyphs'>0.12</text>
+<text x='22.68' y='99.24' text-anchor='end' style='font-size: 5.60px; font-family: "Helvetica";' textLength='10.88px' lengthAdjust='spacingAndGlyphs'>0.14</text>
+<text x='22.68' y='40.18' text-anchor='end' style='font-size: 5.60px; font-family: "Helvetica";' textLength='10.88px' lengthAdjust='spacingAndGlyphs'>0.16</text>
+<polyline points='24.07,215.37 25.82,215.37 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
+<polyline points='24.07,156.30 25.82,156.30 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
+<polyline points='24.07,97.24 25.82,97.24 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
+<polyline points='24.07,38.17 25.82,38.17 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
+<polyline points='25.82,261.21 469.61,261.21 ' style='stroke-width: 0.64; stroke-linecap: square;' />
+<polyline points='77.02,262.96 77.02,261.21 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
+<polyline points='162.37,262.96 162.37,261.21 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
+<polyline points='247.71,262.96 247.71,261.21 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
+<polyline points='333.06,262.96 333.06,261.21 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
+<polyline points='418.40,262.96 418.40,261.21 ' style='stroke-width: 0.64; stroke-linecap: butt;' />
+<text transform='translate(79.61,267.43) rotate(-40)' text-anchor='end' style='font-size: 5.60px; font-family: "Helvetica";' textLength='19.27px' lengthAdjust='spacingAndGlyphs'>Stromal</text>
+<text transform='translate(164.95,267.43) rotate(-40)' text-anchor='end' style='font-size: 5.60px; font-family: "Helvetica";' textLength='28.30px' lengthAdjust='spacingAndGlyphs'>Unresolved</text>
+<text transform='translate(250.30,267.43) rotate(-40)' text-anchor='end' style='font-size: 5.60px; font-family: "Helvetica";' textLength='40.09px' lengthAdjust='spacingAndGlyphs'>Smooth_muscle</text>
+<text transform='translate(335.64,267.43) rotate(-40)' text-anchor='end' style='font-size: 5.60px; font-family: "Helvetica";' textLength='20.19px' lengthAdjust='spacingAndGlyphs'>Immune</text>
+<text transform='translate(420.99,267.43) rotate(-40)' text-anchor='end' style='font-size: 5.60px; font-family: "Helvetica";' textLength='27.69px' lengthAdjust='spacingAndGlyphs'>Endothelial</text>
+<text transform='translate(8.51,142.65) rotate(-90)' text-anchor='middle' style='font-size: 7.00px; font-family: "Helvetica";' textLength='67.27px' lengthAdjust='spacingAndGlyphs'>Mean signature score</text>
+<rect x='476.59' y='121.62' width='38.67' height='42.07' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<text x='480.07' y='130.49' style='font-size: 6.50px; font-family: "Helvetica";' textLength='17.69px' lengthAdjust='spacingAndGlyphs'>Donor</text>
+<rect x='480.07' y='134.69' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<circle cx='484.32' cy='138.94' r='2.15' style='stroke-width: 0.45; stroke: none; fill: #4DBBD5;' />
+<rect x='480.07' y='143.19' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<polygon points='484.32,144.11 487.21,149.11 481.43,149.11 ' style='stroke-width: 0.45; stroke: none; fill: #E64B35;' />
+<rect x='480.07' y='151.70' width='8.50' height='8.50' style='stroke-width: 0.68; stroke: none; fill: #FFFFFF;' />
+<polygon points='482.18,158.10 486.47,158.10 486.47,153.80 482.18,153.80 ' style='stroke-width: 0.45; stroke: none; fill: #00A087;' />
+<text x='492.06' y='141.09' style='font-size: 6.00px; font-family: "Helvetica";' textLength='19.70px' lengthAdjust='spacingAndGlyphs'>Donor3</text>
+<text x='492.06' y='149.60' style='font-size: 6.00px; font-family: "Helvetica";' textLength='19.70px' lengthAdjust='spacingAndGlyphs'>Donor4</text>
+<text x='492.06' y='158.10' style='font-size: 6.00px; font-family: "Helvetica";' textLength='19.70px' lengthAdjust='spacingAndGlyphs'>Donor5</text>
+<text x='25.82' y='19.17' style='font-size: 6.50px; font-family: "Helvetica";' textLength='190.84px' lengthAdjust='spacingAndGlyphs'>Each point is one healthy donor × cell type; descriptive localization</text>
+<text x='25.82' y='9.25' style='font-size: 8.00px; font-weight: bold; font-family: "Helvetica";' textLength='192.16px' lengthAdjust='spacingAndGlyphs'>Reference signature scores by donor and cell type</text>
+</g>
+</g>
+</svg>

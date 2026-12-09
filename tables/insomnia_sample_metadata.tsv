@@ -1,0 +1,43 @@
+sample	title	group	age	sex	BMI	tissue	study_origin
+GSM6360934	Insomnia Disorder [1400c122]	Insomnia	65	female	21.49923325	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360935	Insomnia Disorder [1400c130]	Insomnia	75	male	26.41070366	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360936	Insomnia Disorder [1400c133]	Insomnia	77	female	31.28330994	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360937	Insomnia Disorder [1400c154]	Insomnia	64	female	25.7443676	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360938	Insomnia Disorder [1400c169]	Insomnia	60	male	31.59882355	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360939	Insomnia Disorder [1400c173]	Insomnia	67	female	25.72408867	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360940	Insomnia Disorder [1400c195]	Insomnia	72	male	27.29999924	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360941	Insomnia Disorder [1400c198]	Insomnia	62	male	21.45385742	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360942	Insomnia Disorder [1400c200]	Insomnia	73	female	24.88647461	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360943	Insomnia Disorder [1400c204]	Insomnia	74	male	24.12071037	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360944	Insomnia Disorder [1400c240]	Insomnia	73	male	26.60000038	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360945	Insomnia Disorder [1400c255]	Insomnia	68	female	20.5	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360946	Insomnia Disorder [1400c271]	Insomnia	62	female	30.81934929	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360947	Insomnia Disorder [1400c279]	Insomnia	73	female	31.29999924	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360948	Insomnia Disorder [1400c287]	Insomnia	70	female	23.5	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360949	Insomnia Disorder [1400c288]	Insomnia	60	female	27.39999962	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360950	Insomnia Disorder [1400c289]	Insomnia	61	female	22.60000038	PBMCs	Behavioral_Treatment_of_Insomnia_in_Aging
+GSM6360951	No insomina disorder [930c00610]	Control	66	female	21.28	PBMCs	SHARE
+GSM6360952	No insomina disorder [930c01334]	Control	69	female	26.77	PBMCs	SHARE
+GSM6360953	No insomina disorder [930c01434]	Control	62	male	31.45	PBMCs	SHARE
+GSM6360954	No insomina disorder [930c02526]	Control	67	female	18.84	PBMCs	SHARE
+GSM6360955	No insomina disorder [930c03209]	Control	62	female	29.81	PBMCs	SHARE
+GSM6360956	No insomina disorder [930c06134]	Control	71	male	24.96	PBMCs	SHARE
+GSM6360957	No insomina disorder [930c08217]	Control	63	male	26.69	PBMCs	SHARE
+GSM6360958	No insomina disorder [930c08672]	Control	62	male	28.94	PBMCs	SHARE
+GSM6360959	No insomina disorder [930c10095]	Control	61	female	29.52	PBMCs	SHARE
+GSM6360960	No insomina disorder [930c11316]	Control	67	female	27.21	PBMCs	SHARE
+GSM6360961	No insomina disorder [930c12581]	Control	78	female	26.04	PBMCs	SHARE
+GSM6360962	No insomina disorder [930c12645]	Control	79	male	30.42	PBMCs	SHARE
+GSM6360963	No insomina disorder [930c12728]	Control	72	female	20.63	PBMCs	SHARE
+GSM6360964	No insomina disorder [930c12795]	Control	73	female	32.74	PBMCs	SHARE
+GSM6360965	No insomina disorder [930c13017]	Control	77	male	36.03	PBMCs	SHARE
+GSM6360966	No insomina disorder [930c13504]	Control	72	male	24.41	PBMCs	SHARE
+GSM6360967	No insomina disorder [930c14402]	Control	62	male	24.9	PBMCs	SHARE
+GSM6360968	No insomina disorder [930c14509]	Control	70	female	35.25	PBMCs	SHARE
+GSM6360969	No insomina disorder [930c16909]	Control	65	male	24.33	PBMCs	SHARE
+GSM6360970	No insomina disorder [930c17787]	Control	63	female	33.3	PBMCs	SHARE
+GSM6360971	No insomina disorder [930c19097]	Control	74	female	29.79	PBMCs	SHARE
+GSM6360972	No insomina disorder [930c19426]	Control	71	male	24.96	PBMCs	SHARE
+GSM6360973	No insomina disorder [930c22458]	Control	80	male	25.32	PBMCs	SHARE
+GSM6360974	No insomina disorder [930c24864]	Control	78	female	23.69	PBMCs	SHARE
+GSM6360975	No insomina disorder [930c25759]	Control	65	male	24.85	PBMCs	SHARE
